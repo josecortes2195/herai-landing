@@ -2,9 +2,9 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-<title>HerAI — App de ciclo menstrual, nutrición y entrenamiento hormonal</title>
-<meta name="description" content="HerAI personaliza tu nutrición y entrenamiento según tu ciclo menstrual y fases hormonales. Inteligencia artificial al servicio de tu biología femenina.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>HerAI: app de ciclo menstrual y salud hormonal con IA</title>
+<meta name="description" content="App gratuita para Android que adapta tu nutrición y tu entrenamiento a cada fase de tu ciclo menstrual: plan de comidas, rutina de entreno, seguimiento del ciclo y chat con IA.">
 <link rel="canonical" href="https://heraiapp.es/">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <meta name="robots" content="index, follow">
@@ -29,15 +29,19 @@
 <meta property="og:url" content="https://heraiapp.es/">
 <meta property="og:site_name" content="HerAI">
 <meta property="og:locale" content="es_ES">
-<meta property="og:title" content="HerAI — App de ciclo menstrual, nutrición y entrenamiento hormonal">
-<meta property="og:description" content="HerAI personaliza tu nutrición y entrenamiento según tu ciclo menstrual y fases hormonales. Inteligencia artificial al servicio de tu biología femenina.">
+<meta property="og:title" content="HerAI: app de ciclo menstrual y salud hormonal con IA">
+<meta property="og:description" content="App gratuita para Android que adapta tu nutrición y tu entrenamiento a cada fase de tu ciclo menstrual: plan de comidas, rutina de entreno, seguimiento del ciclo y chat con IA.">
 <meta property="og:image" content="https://heraiapp.es/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="HerAI, salud hormonal personalizada">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="HerAI — App de ciclo menstrual, nutrición y entrenamiento hormonal">
-<meta name="twitter:description" content="HerAI personaliza tu nutrición y entrenamiento según tu ciclo menstrual y fases hormonales.">
+<meta name="twitter:title" content="HerAI: app de ciclo menstrual y salud hormonal con IA">
+<meta name="twitter:description" content="La app que adapta tu nutrición y tu entrenamiento a cada fase de tu ciclo menstrual.">
 <meta name="twitter:image" content="https://heraiapp.es/img/twitter-card.png">
+<meta name="twitter:image:alt" content="HerAI, salud hormonal personalizada">
 
 <!-- JSON-LD: datos estructurados -->
 <script type="application/ld+json">
@@ -49,42 +53,69 @@
       "@id": "https://heraiapp.es/#website",
       "url": "https://heraiapp.es/",
       "name": "HerAI",
-      "description": "App de ciclo menstrual, nutrición y entrenamiento hormonal con inteligencia artificial",
-      "inLanguage": "es"
-    },
-    {
-      "@type": "MobileApplication",
-      "@id": "https://heraiapp.es/#app",
-      "name": "HerAI",
-      "description": "HerAI personaliza tu nutrición y entrenamiento según tu ciclo menstrual y fases hormonales. Inteligencia artificial al servicio de tu biología femenina.",
-      "url": "https://heraiapp.es/",
-      "applicationCategory": "HealthApplication",
-      "operatingSystem": "Android",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "EUR"
-      },
-      "featureList": [
-        "Seguimiento del ciclo menstrual",
-        "Plan nutricional personalizado por fase hormonal",
-        "Plan de entrenamiento adaptado al ciclo",
-        "Chat con IA hormonal",
-        "Soporte para SOP, endometriosis e hipotiroidismo"
-      ]
+      "description": "App de ciclo menstrual y salud hormonal: nutrición y entrenamiento adaptados a cada fase",
+      "inLanguage": "es",
+      "publisher": {
+        "@id": "https://heraiapp.es/#organization"
+      }
     },
     {
       "@type": "Organization",
       "@id": "https://heraiapp.es/#organization",
       "name": "HerAI",
       "url": "https://heraiapp.es/",
-      "logo": "https://heraiapp.es/img/og-image.png"
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://heraiapp.es/img/android-chrome-512x512.png",
+        "width": 512,
+        "height": 512
+      },
+      "email": "heraiapp@gmail.com",
+      "sameAs": [
+        "https://play.google.com/store/apps/details?id=com.heraiapp.android"
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://heraiapp.es/#app",
+      "name": "HerAI",
+      "description": "App de salud hormonal femenina que adapta tu nutrición y tu entrenamiento a cada fase de tu ciclo menstrual, con seguimiento del ciclo, registro de sueño y síntomas y chat con IA.",
+      "url": "https://heraiapp.es/",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.heraiapp.android",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.heraiapp.android",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Android",
+      "inLanguage": "es",
+      "isAccessibleForFree": true,
+      "publisher": {
+        "@id": "https://heraiapp.es/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "screenshot": [
+        "https://heraiapp.es/img/screen-hoy.jpg",
+        "https://heraiapp.es/img/screen-nutricion.jpg",
+        "https://heraiapp.es/img/screen-entreno.jpg",
+        "https://heraiapp.es/img/screen-ciclo.jpg",
+        "https://heraiapp.es/img/screen-chat.jpg"
+      ],
+      "featureList": [
+        "Seguimiento del ciclo menstrual con predicción basada en tu historial",
+        "Plan nutricional semanal adaptado a tu fase hormonal",
+        "Plan de entrenamiento adaptado al ciclo",
+        "Registro de sueño, ánimo y síntomas",
+        "Chat con IA que conoce tu fase",
+        "Adaptaciones para SOP, endometriosis, hipotiroidismo, resistencia a la insulina y migraña"
+      ]
     }
   ]
 }
 </script>
 
-<!-- JSON-LD: FAQ (aparece en "La gente también pregunta" de Google) -->
+<!-- JSON-LD: FAQ (refleja la sección de preguntas frecuentes visible en la página) -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -95,7 +126,15 @@
       "name": "¿Qué es HerAI?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "HerAI es una app de salud hormonal femenina que personaliza tu nutrición y entrenamiento cada día según tu ciclo menstrual y tus fases hormonales, usando inteligencia artificial."
+        "text": "HerAI es una app de salud hormonal femenina para Android. Calcula en qué fase de tu ciclo menstrual estás y adapta cada día tu nutrición, tu entrenamiento y tus recomendaciones de bienestar a esa fase, con ayuda de inteligencia artificial."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Para qué sirve una app de salud hormonal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Para entender cómo cambian tus hormonas a lo largo del mes y usarlo a tu favor. Además de predecir tu regla como cualquier app de ciclo menstrual, HerAI relaciona tu fase con tu energía, tu sueño, tu ánimo y tus síntomas, y te propone qué comer y cómo entrenar en consecuencia."
       }
     },
     {
@@ -103,15 +142,31 @@
       "name": "¿Cómo adapta HerAI mi nutrición al ciclo menstrual?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "HerAI detecta tu fase hormonal actual (menstrual, folicular, ovulatoria o lútea) y genera un plan semanal de comidas con calorías y macros adaptados a las necesidades energéticas de esa fase, con lista de la compra incluida. Cuando cambias de fase, puedes actualizar el plan para adaptarlo a la nueva."
+        "text": "HerAI detecta tu fase hormonal actual (menstrual, folicular, ovulatoria o lútea) y genera un plan semanal de comidas con calorías y macros adaptados a las necesidades energéticas de esa fase, con lista de la compra incluida. Cuando cambias de fase, puedes actualizar el plan para adaptarlo a la nueva. Si quieres saber qué conviene comer en cada fase, tienes la guía qué comer en cada fase del ciclo menstrual."
       }
     },
     {
       "@type": "Question",
-      "name": "¿Es compatible HerAI con el síndrome de ovario poliquístico (SOP)?",
+      "name": "¿Se puede entrenar según el ciclo menstrual?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí. HerAI tiene un modo específico para SOP que ajusta la nutrición y el entrenamiento teniendo en cuenta la resistencia a la insulina, el perfil androgénico elevado y los ciclos irregulares propios del síndrome."
+        "text": "Sí. HerAI genera un plan semanal de entrenamiento que ajusta el volumen y la intensidad a tu fase: más carga en la fase folicular y en la ovulación, cuando sueles tener más energía, y menos volumen en la fase lútea y en la menstruación, para favorecer la recuperación. También tiene en cuenta tu nivel, tu material y los días que puedes entrenar. La investigación sobre este tema aún está en desarrollo, así que el plan es una guía: si un día te encuentras de otra manera, manda cómo te sientes. Más detalle en cómo entrenar según tu ciclo menstrual."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo predice HerAI mi próxima regla?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A partir de tus propios ciclos registrados, no de un promedio fijo de 28 días. HerAI calcula la duración media de tu ciclo y su variabilidad, y te muestra la próxima regla estimada con su nivel de confianza. Cuantos más ciclos registres, más precisa es la predicción."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Sirve HerAI si tengo SOP, endometriosis o hipotiroidismo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Si indicas un diagnóstico, HerAI adapta el plan: para el SOP y la resistencia a la insulina prioriza alimentos de índice glucémico bajo y proteína en cada comida; para la endometriosis, una dieta antiinflamatoria con omega-3 y menos gluten y lácteos; para el hipotiroidismo, yodo y selenio. También tiene en cuenta la migraña y los síntomas premenstruales. Tienes guías sobre alimentación para el SOP, endometriosis y tiroides y ciclo menstrual."
       }
     },
     {
@@ -124,7 +179,7 @@
     },
     {
       "@type": "Question",
-      "name": "¿En qué plataformas está disponible HerAI?",
+      "name": "¿En qué móviles está disponible HerAI?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "HerAI está disponible para Android en Google Play. Todavía no hay versión para iPhone."
@@ -132,10 +187,10 @@
     },
     {
       "@type": "Question",
-      "name": "¿HerAI es compatible con endometriosis?",
+      "name": "¿HerAI sustituye a mi médico o sirve como anticonceptivo?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí. HerAI incluye adaptaciones específicas para endometriosis: reducción de gluten y lácteos, aumento de verduras crucíferas con sulforafano antiinflamatorio, Omega-3 elevado y eliminación del alcohol."
+        "text": "No. HerAI es una herramienta informativa: no diagnostica ni sustituye el consejo de un profesional de la salud, y te recomienda consultar cuando algo lo requiere. Las fechas de ovulación que muestra son estimaciones, por lo que no deben usarse como método anticonceptivo."
       }
     }
   ]
@@ -1144,9 +1199,103 @@ h3.condition-name {
   opacity: 0.5;
 }
 
+.condition-link {
+  display: inline-block;
+  margin-top: 14px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--burg);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s;
+}
+.condition-link:hover { border-bottom-color: currentColor; }
+
+/* ─── GUÍAS ──────────────────────────────────────────────── */
+#guias { padding: 100px 0 60px; }
+.guides-header { text-align: center; max-width: 600px; margin: 0 auto 56px; }
+.guides-header .section-label { justify-content: center; }
+.guides-header .section-desc { margin: 0 auto; }
+.guides-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.guide-card {
+  display: block;
+  padding: 28px 26px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(201,96,128,0.14);
+  text-decoration: none;
+  transition: transform 0.3s var(--ease-out), border-color 0.2s, background 0.2s;
+}
+.guide-card:hover { transform: translateY(-3px); border-color: rgba(201,96,128,0.35); background: rgba(255,255,255,0.05); }
+.guide-tag {
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+h3.guide-title {
+  font-family: var(--ff-serif);
+  font-size: 1.15rem;
+  font-weight: 400;
+  line-height: 1.3;
+  color: var(--cream);
+  margin: 10px 0 8px;
+}
+.guide-desc { font-size: 0.84rem; font-weight: 300; color: var(--muted); line-height: 1.55; }
+.guides-more { text-align: center; margin-top: 36px; }
+.guides-more a { color: var(--rose-l); font-size: 0.9rem; text-decoration: none; border-bottom: 1px solid rgba(240,200,212,0.3); }
+.guides-more a:hover { border-bottom-color: var(--rose-l); }
+
+/* ─── FAQ ────────────────────────────────────────────────── */
+#faq { padding: 60px 0 40px; }
+.faq-inner { max-width: 780px; }
+.faq-header { text-align: center; margin-bottom: 40px; }
+.faq-header .section-label { justify-content: center; }
+.faq-item { border-bottom: 1px solid rgba(245,237,232,0.08); }
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 20px 36px 20px 0;
+  position: relative;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--cream);
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: '+';
+  position: absolute;
+  right: 4px; top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.3rem;
+  font-weight: 300;
+  color: var(--rose);
+  transition: transform 0.2s;
+}
+.faq-item[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+.faq-item summary:focus-visible { outline: 2px solid var(--rose); outline-offset: 4px; border-radius: 4px; }
+.faq-item p {
+  padding: 0 0 22px;
+  font-size: 0.92rem;
+  font-weight: 300;
+  color: var(--muted);
+  line-height: 1.75;
+}
+.faq-item p a { color: var(--rose-l); }
+
 /* ─── RESPONSIVE additions ───────────────────────────────── */
 @media (max-width: 900px) {
   .conditions-grid { grid-template-columns: 1fr; }
+  .guides-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px) {
+  .guides-grid { grid-template-columns: 1fr; }
+  #guias { padding: 72px 0 40px; }
 }
 </style>
 </head>
@@ -1225,7 +1374,7 @@ h3.condition-name {
   <div class="orb orb-4"></div>
   <div class="hero-stars" id="heroStars"></div>
 
-  <div class="hero-eyebrow">Tu compañera hormonal con IA</div>
+  <div class="hero-eyebrow">App de salud hormonal con IA</div>
 
   <h1 class="hero-title">
     Sincroniza tu vida<br>
@@ -1233,8 +1382,8 @@ h3.condition-name {
   </h1>
 
   <p class="hero-sub">
-    HerAI personaliza tu nutrición y entrenamiento cada día
-    según tu fase hormonal — porque tu biología no es estática,
+    HerAI es la app que adapta tu nutrición y tu entrenamiento
+    a cada fase de tu ciclo menstrual — porque tu biología no es estática,
     y tu rutina tampoco debería serlo.
   </p>
 
@@ -1572,6 +1721,7 @@ h3.condition-name {
           <li>Prioridad a zinc y magnesio en cada fase</li>
           <li>Proteína en cada ingesta para estabilizar insulina</li>
         </ul>
+        <a class="condition-link" href="/blog/sop-alimentacion.html">Guía: Alimentación para el SOP →</a>
       </div>
 
       <div class="condition-card c-endo reveal reveal-delay-1" style="transform-origin: top right">
@@ -1584,6 +1734,7 @@ h3.condition-name {
           <li>Omega-3 elevado como antiinflamatorio natural</li>
           <li>Eliminación total del alcohol</li>
         </ul>
+        <a class="condition-link" href="/blog/endometriosis-alimentacion.html">Guía: Endometriosis y alimentación →</a>
       </div>
 
       <div class="condition-card c-hipo reveal-tilt reveal-delay-2">
@@ -1596,6 +1747,7 @@ h3.condition-name {
           <li>Selenio activo (nueces de Brasil, atún)</li>
           <li>Compatible con levotiroxina — no interfiere con la medicación</li>
         </ul>
+        <a class="condition-link" href="/blog/tiroides-ciclo-menstrual.html">Guía: Tiroides y ciclo menstrual →</a>
       </div>
 
       <div class="condition-card c-ins reveal-left reveal-delay-1">
@@ -1608,6 +1760,7 @@ h3.condition-name {
           <li>Ayuno nocturno de 12 horas integrado en el horario</li>
           <li>Eliminación de zumos y fruta sola (pico glucémico)</li>
         </ul>
+        <a class="condition-link" href="/blog/resistencia-insulina.html">Guía: Resistencia a la insulina y ciclo →</a>
       </div>
 
       <div class="condition-card c-mig reveal reveal-delay-2" style="transform-origin: bottom left">
@@ -1620,6 +1773,7 @@ h3.condition-name {
           <li>Hidratación constante integrada en cada día del plan</li>
           <li>Magnesio diario como preventivo natural</li>
         </ul>
+        <a class="condition-link" href="/blog/migrana-hormonal.html">Guía: Migraña hormonal →</a>
       </div>
 
       <div class="condition-card c-spm reveal-right reveal-delay-3">
@@ -1632,6 +1786,7 @@ h3.condition-name {
           <li>Carbohidratos complejos para controlar antojos sin pico glucémico</li>
           <li>Reducción de cafeína y sodio (retención de líquidos)</li>
         </ul>
+        <a class="condition-link" href="/blog/spm-sintomas-premenstruales.html">Guía: Cómo aliviar el SPM →</a>
       </div>
 
     </div>
@@ -1677,6 +1832,98 @@ h3.condition-name {
   </div>
 </section>
 
+<!-- GUÍAS DEL BLOG -->
+<section id="guias">
+  <div class="section-inner">
+    <div class="guides-header reveal">
+      <div class="section-label">Aprende sobre tu ciclo</div>
+      <h2 class="section-title">Guías de <em>salud hormonal</em></h2>
+      <p class="section-desc">Artículos claros sobre nutrición, entrenamiento y síntomas en cada fase del ciclo menstrual.</p>
+    </div>
+    <div class="guides-grid">
+      <a class="guide-card" href="/blog/nutricion-ciclo-menstrual.html">
+        <span class="guide-tag">Nutrición</span>
+        <h3 class="guide-title">Qué comer en cada fase del ciclo menstrual</h3>
+        <p class="guide-desc">Qué alimentos te convienen en la fase menstrual, folicular, ovulatoria y lútea.</p>
+      </a>
+      <a class="guide-card" href="/blog/entrenamiento-ciclo-menstrual.html">
+        <span class="guide-tag">Entrenamiento</span>
+        <h3 class="guide-title">Cómo entrenar según tu ciclo menstrual</h3>
+        <p class="guide-desc">Qué tipo de ejercicio encaja mejor con cada fase hormonal.</p>
+      </a>
+      <a class="guide-card" href="/blog/spm-sintomas-premenstruales.html">
+        <span class="guide-tag">SPM</span>
+        <h3 class="guide-title">Cómo aliviar los síntomas premenstruales</h3>
+        <p class="guide-desc">Por qué aparece el SPM y qué hábitos y alimentos ayudan.</p>
+      </a>
+      <a class="guide-card" href="/blog/sueno-ciclo-menstrual.html">
+        <span class="guide-tag">Sueño</span>
+        <h3 class="guide-title">Por qué duermes peor antes de la regla</h3>
+        <p class="guide-desc">Cómo cambian tu temperatura y tu descanso a lo largo del ciclo.</p>
+      </a>
+      <a class="guide-card" href="/blog/sop-alimentacion.html">
+        <span class="guide-tag">SOP</span>
+        <h3 class="guide-title">Alimentación para el SOP</h3>
+        <p class="guide-desc">Qué comer y qué evitar con síndrome de ovario poliquístico.</p>
+      </a>
+      <a class="guide-card" href="/blog/progesterona-baja.html">
+        <span class="guide-tag">Hormonas</span>
+        <h3 class="guide-title">Progesterona baja: síntomas y causas</h3>
+        <p class="guide-desc">Cómo reconocerla y qué puedes hacer con tus hábitos.</p>
+      </a>
+    </div>
+    <p class="guides-more"><a href="/blog/">Ver todos los artículos del blog →</a></p>
+  </div>
+</section>
+
+<!-- PREGUNTAS FRECUENTES -->
+<section id="faq">
+  <div class="section-inner faq-inner">
+    <div class="faq-header">
+      <div class="section-label">Preguntas frecuentes</div>
+      <h2 class="section-title">Lo que más nos <em>preguntáis</em></h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>¿Qué es HerAI?</summary>
+        <p>HerAI es una app de salud hormonal femenina para Android. Calcula en qué fase de tu ciclo menstrual estás y adapta cada día tu nutrición, tu entrenamiento y tus recomendaciones de bienestar a esa fase, con ayuda de inteligencia artificial.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿Para qué sirve una app de salud hormonal?</summary>
+        <p>Para entender cómo cambian tus hormonas a lo largo del mes y usarlo a tu favor. Además de predecir tu regla como cualquier app de ciclo menstrual, HerAI relaciona tu fase con tu energía, tu sueño, tu ánimo y tus síntomas, y te propone qué comer y cómo entrenar en consecuencia.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿Cómo adapta HerAI mi nutrición al ciclo menstrual?</summary>
+        <p>HerAI detecta tu fase hormonal actual (menstrual, folicular, ovulatoria o lútea) y genera un plan semanal de comidas con calorías y macros adaptados a las necesidades energéticas de esa fase, con lista de la compra incluida. Cuando cambias de fase, puedes actualizar el plan para adaptarlo a la nueva. Si quieres saber qué conviene comer en cada fase, tienes la guía <a href="/blog/nutricion-ciclo-menstrual.html">qué comer en cada fase del ciclo menstrual</a>.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿Se puede entrenar según el ciclo menstrual?</summary>
+        <p>Sí. HerAI genera un plan semanal de entrenamiento que ajusta el volumen y la intensidad a tu fase: más carga en la fase folicular y en la ovulación, cuando sueles tener más energía, y menos volumen en la fase lútea y en la menstruación, para favorecer la recuperación. También tiene en cuenta tu nivel, tu material y los días que puedes entrenar. La investigación sobre este tema aún está en desarrollo, así que el plan es una guía: si un día te encuentras de otra manera, manda cómo te sientes. Más detalle en <a href="/blog/entrenamiento-ciclo-menstrual.html">cómo entrenar según tu ciclo menstrual</a>.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿Cómo predice HerAI mi próxima regla?</summary>
+        <p>A partir de tus propios ciclos registrados, no de un promedio fijo de 28 días. HerAI calcula la duración media de tu ciclo y su variabilidad, y te muestra la próxima regla estimada con su nivel de confianza. Cuantos más ciclos registres, más precisa es la predicción.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿Sirve HerAI si tengo SOP, endometriosis o hipotiroidismo?</summary>
+        <p>Sí. Si indicas un diagnóstico, HerAI adapta el plan: para el SOP y la resistencia a la insulina prioriza alimentos de índice glucémico bajo y proteína en cada comida; para la endometriosis, una dieta antiinflamatoria con omega-3 y menos gluten y lácteos; para el hipotiroidismo, yodo y selenio. También tiene en cuenta la migraña y los síntomas premenstruales. Tienes guías sobre <a href="/blog/sop-alimentacion.html">alimentación para el SOP</a>, <a href="/blog/endometriosis-alimentacion.html">endometriosis</a> y <a href="/blog/tiroides-ciclo-menstrual.html">tiroides y ciclo menstrual</a>.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿HerAI es gratuita?</summary>
+        <p>Sí. HerAI es gratuita y no tiene suscripción ni pagos dentro de la app: se financia con anuncios con recompensa que aparecen en algunas acciones, como generar tu plan o ampliar los mensajes diarios del chat.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿En qué móviles está disponible HerAI?</summary>
+        <p>HerAI está disponible para Android en Google Play. Todavía no hay versión para iPhone.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿HerAI sustituye a mi médico o sirve como anticonceptivo?</summary>
+        <p>No. HerAI es una herramienta informativa: no diagnostica ni sustituye el consejo de un profesional de la salud, y te recomienda consultar cuando algo lo requiere. Las fechas de ovulación que muestra son estimaciones, por lo que no deben usarse como método anticonceptivo.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
 <!-- DOWNLOAD CTA -->
 <section id="download">
   <div class="section-inner" style="text-align:center">
@@ -1704,7 +1951,7 @@ h3.condition-name {
     </p>
     <ul class="footer-links">
       <li><a href="#showcase-hoy">Funciones</a></li>
-      <li><a href="#science">Ciencia</a></li>
+      <li><a href="#faq">Preguntas frecuentes</a></li>
       <li><a href="/blog/">Blog</a></li>
       <li><a href="/privacy.html">Política de privacidad</a></li>
     </ul>
