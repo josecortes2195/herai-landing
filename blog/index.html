@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Blog HerAI — Ciencia hormonal para mujeres</title>
+<title>Blog de salud hormonal y ciclo menstrual — HerAI</title>
 <meta name="description" content="Artículos sobre nutrición, entrenamiento y salud hormonal femenina. Aprende a vivir en sintonía con tu ciclo menstrual.">
 <link rel="canonical" href="https://heraiapp.es/blog/">
 <meta name="robots" content="index, follow">
@@ -17,9 +17,16 @@
 <meta property="og:url" content="https://heraiapp.es/blog/">
 <meta property="og:site_name" content="HerAI">
 <meta property="og:locale" content="es_ES">
-<meta property="og:title" content="Blog HerAI — Ciencia hormonal para mujeres">
+<meta property="og:title" content="Blog de salud hormonal y ciclo menstrual — HerAI">
 <meta property="og:description" content="Artículos sobre nutrición, entrenamiento y salud hormonal femenina. Aprende a vivir en sintonía con tu ciclo menstrual.">
-<meta property="og:image" content="https://heraiapp.es/img/logo.jpg">
+<meta property="og:image" content="https://heraiapp.es/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="HerAI, salud hormonal personalizada">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Blog de salud hormonal y ciclo menstrual — HerAI">
+<meta name="twitter:description" content="Artículos sobre nutrición, entrenamiento y salud hormonal femenina. Aprende a vivir en sintonía con tu ciclo menstrual.">
+<meta name="twitter:image" content="https://heraiapp.es/img/og-image.png">
 
 <script type="application/ld+json">
 {
@@ -32,7 +39,7 @@
     "@type": "Organization",
     "name": "HerAI",
     "url": "https://heraiapp.es",
-    "logo": "https://heraiapp.es/img/logo.jpg"
+    "logo": "https://heraiapp.es/img/android-chrome-512x512.png"
   }
 }
 </script>
@@ -149,7 +156,7 @@ nav.scrolled {
   position: fixed;
   inset: 0;
   background: rgba(26,10,20,0.97);
-  backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
   z-index: 200;
   display: flex;
   flex-direction: column;
@@ -308,6 +315,8 @@ nav.scrolled {
   align-items: center;
   justify-content: space-between;
 }
+.article-card h2 a { color: inherit; text-decoration: none; }
+.article-card h2 a:hover { color: var(--rose-l); }
 .card-date {
   font-size: 0.75rem;
   color: var(--muted2);
@@ -371,7 +380,7 @@ footer {
     <li><a href="/#showcase-chat">IA</a></li>
     <li><a href="/#conditions">Condiciones</a></li>
     <li><a href="/blog/" class="active">Blog</a></li>
-    <li><a href="/" class="nav-cta">Descarga gratis</a></li>
+    <li><a href="https://play.google.com/store/apps/details?id=com.heraiapp.android&amp;referrer=utm_source%3Dheraiapp.es%26utm_medium%3Dblog-nav%26utm_campaign%3Dblog-index" class="nav-cta" target="_blank" rel="noopener">Descarga gratis</a></li>
   </ul>
   <button class="nav-hamburger" id="hamburger" aria-label="Menú">
     <span></span><span></span><span></span>
@@ -379,7 +388,7 @@ footer {
 </nav>
 
 <div class="mobile-menu" id="mobileMenu">
-  <button class="mobile-menu-close" id="menuClose">✕</button>
+  <button class="mobile-menu-close" id="menuClose" aria-label="Cerrar menú">✕</button>
   <a href="/" class="menu-link">La app</a>
   <a href="/#conditions" class="menu-link">Condiciones</a>
   <a href="/blog/" class="menu-link">Blog</a>
@@ -389,7 +398,7 @@ footer {
   <div class="orb orb-1"></div>
   <div class="orb orb-2"></div>
   <div class="blog-eyebrow">Ciencia hormonal aplicada</div>
-  <h1>Blog <em>HerAI</em></h1>
+  <h1>Blog de <em>salud hormonal</em></h1>
   <p>Todo lo que necesitas saber sobre nutrición, entrenamiento y salud hormonal femenina, explicado sin tecnicismos.</p>
 </section>
 
@@ -403,12 +412,12 @@ footer {
           <span class="card-tag nutricion">Nutrición</span>
           <span class="card-time">8 min de lectura</span>
         </div>
-        <h2>Qué comer en cada fase del ciclo menstrual</h2>
+        <h2><a href="/blog/nutricion-ciclo-menstrual.html">Qué comer en cada fase del ciclo menstrual</a></h2>
         <p>Tu metabolismo, tus necesidades energéticas y tu digestión cambian cada semana del mes. Descubre qué alimentos potencian cada fase y cuáles debes evitar.</p>
       </div>
       <div class="card-footer">
         <span class="card-date">12 abril 2026</span>
-        <a href="/blog/nutricion-ciclo-menstrual.html" class="card-link">Leer artículo →</a>
+        <a href="/blog/nutricion-ciclo-menstrual.html" class="card-link" aria-hidden="true" tabindex="-1">Leer artículo →</a>
       </div>
     </article>
 
@@ -419,12 +428,12 @@ footer {
           <span class="card-tag entreno">Entrenamiento</span>
           <span class="card-time">7 min de lectura</span>
         </div>
-        <h2>Cómo entrenar según tu ciclo menstrual</h2>
+        <h2><a href="/blog/entrenamiento-ciclo-menstrual.html">Cómo entrenar según tu ciclo menstrual</a></h2>
         <p>Hay semanas en las que puedes levantar más peso, correr más rápido y recuperarte antes. Y semanas en las que tu cuerpo pide calma. Aprende a distinguirlas.</p>
       </div>
       <div class="card-footer">
         <span class="card-date">12 abril 2026</span>
-        <a href="/blog/entrenamiento-ciclo-menstrual.html" class="card-link">Leer artículo →</a>
+        <a href="/blog/entrenamiento-ciclo-menstrual.html" class="card-link" aria-hidden="true" tabindex="-1">Leer artículo →</a>
       </div>
     </article>
 
@@ -435,12 +444,12 @@ footer {
           <span class="card-tag condicion">SOP</span>
           <span class="card-time">10 min de lectura</span>
         </div>
-        <h2>Alimentación para el SOP: guía completa</h2>
+        <h2><a href="/blog/sop-alimentacion.html">Alimentación para el SOP: guía completa</a></h2>
         <p>El síndrome de ovario poliquístico afecta a 1 de cada 10 mujeres. La alimentación es la herramienta más potente para controlarlo. Esto es lo que necesitas saber.</p>
       </div>
       <div class="card-footer">
         <span class="card-date">12 abril 2026</span>
-        <a href="/blog/sop-alimentacion.html" class="card-link">Leer artículo →</a>
+        <a href="/blog/sop-alimentacion.html" class="card-link" aria-hidden="true" tabindex="-1">Leer artículo →</a>
       </div>
     </article>
 
@@ -451,12 +460,12 @@ footer {
           <span class="card-tag" style="background:rgba(200,80,112,0.18);color:#e090a8;">SPM</span>
           <span class="card-time">8 min de lectura</span>
         </div>
-        <h2>SPM: cómo aliviar los síntomas premenstruales con alimentación</h2>
+        <h2><a href="/blog/spm-sintomas-premenstruales.html">SPM: cómo aliviar los síntomas premenstruales con alimentación</a></h2>
         <p>Hinchazón, irritabilidad, antojos incontrolables. No es tu carácter. Es el síndrome premenstrual, y tiene solución dietética respaldada por evidencia.</p>
       </div>
       <div class="card-footer">
         <span class="card-date">12 abril 2026</span>
-        <a href="/blog/spm-sintomas-premenstruales.html" class="card-link">Leer artículo →</a>
+        <a href="/blog/spm-sintomas-premenstruales.html" class="card-link" aria-hidden="true" tabindex="-1">Leer artículo →</a>
       </div>
     </article>
 
@@ -467,12 +476,12 @@ footer {
           <span class="card-tag" style="background:rgba(200,80,112,0.15);color:#e898b8;">Endometriosis</span>
           <span class="card-time">9 min de lectura</span>
         </div>
-        <h2>Endometriosis y alimentación: guía práctica</h2>
+        <h2><a href="/blog/endometriosis-alimentacion.html">Endometriosis y alimentación: guía práctica</a></h2>
         <p>La alimentación antiinflamatoria es una de las herramientas más potentes para reducir el dolor, la fatiga y la progresión de la endometriosis.</p>
       </div>
       <div class="card-footer">
         <span class="card-date">12 abril 2026</span>
-        <a href="/blog/endometriosis-alimentacion.html" class="card-link">Leer artículo →</a>
+        <a href="/blog/endometriosis-alimentacion.html" class="card-link" aria-hidden="true" tabindex="-1">Leer artículo →</a>
       </div>
     </article>
 
@@ -483,12 +492,12 @@ footer {
           <span class="card-tag" style="background:rgba(96,80,160,0.18);color:#b0a0e0;">Hormonas</span>
           <span class="card-time">8 min de lectura</span>
         </div>
-        <h2>Progesterona baja: síntomas, causas y cómo mejorarla</h2>
+        <h2><a href="/blog/progesterona-baja.html">Progesterona baja: síntomas, causas y cómo mejorarla</a></h2>
         <p>Ciclos cortos, insomnio premenstrual, SPM intenso. Pueden ser señales de progesterona baja. Te explicamos qué es y qué hacer.</p>
       </div>
       <div class="card-footer">
         <span class="card-date">12 abril 2026</span>
-        <a href="/blog/progesterona-baja.html" class="card-link">Leer artículo →</a>
+        <a href="/blog/progesterona-baja.html" class="card-link" aria-hidden="true" tabindex="-1">Leer artículo →</a>
       </div>
     </article>
 
@@ -499,12 +508,12 @@ footer {
           <span class="card-tag" style="background:rgba(201,169,110,0.18);color:var(--gold);">Tiroides</span>
           <span class="card-time">9 min de lectura</span>
         </div>
-        <h2>Tiroides y ciclo menstrual: cómo se relacionan</h2>
+        <h2><a href="/blog/tiroides-ciclo-menstrual.html">Tiroides y ciclo menstrual: cómo se relacionan</a></h2>
         <p>Ciclos que se alargan, reglas abundantes, fatiga persistente. La causa puede estar en la tiroides. Descubre cómo se relacionan y qué nutrientes ayudan.</p>
       </div>
       <div class="card-footer">
         <span class="card-date">12 agosto 2026</span>
-        <a href="/blog/tiroides-ciclo-menstrual.html" class="card-link">Leer artículo →</a>
+        <a href="/blog/tiroides-ciclo-menstrual.html" class="card-link" aria-hidden="true" tabindex="-1">Leer artículo →</a>
       </div>
     </article>
 
@@ -515,12 +524,12 @@ footer {
           <span class="card-tag" style="background:rgba(139,166,114,0.18);color:#8ba672;">Metabolismo</span>
           <span class="card-time">9 min de lectura</span>
         </div>
-        <h2>Resistencia a la insulina y ciclo menstrual: qué debes saber</h2>
+        <h2><a href="/blog/resistencia-insulina.html">Resistencia a la insulina y ciclo menstrual: qué debes saber</a></h2>
         <p>Antojos de azúcar, cansancio tras comer, ciclos irregulares. La resistencia a la insulina afecta a tus hormonas más de lo que crees, incluso sin sobrepeso.</p>
       </div>
       <div class="card-footer">
         <span class="card-date">18 agosto 2026</span>
-        <a href="/blog/resistencia-insulina.html" class="card-link">Leer artículo →</a>
+        <a href="/blog/resistencia-insulina.html" class="card-link" aria-hidden="true" tabindex="-1">Leer artículo →</a>
       </div>
     </article>
 
@@ -531,12 +540,12 @@ footer {
           <span class="card-tag" style="background:rgba(42,122,122,0.18);color:#4a9a9a;">Migraña</span>
           <span class="card-time">9 min de lectura</span>
         </div>
-        <h2>Migraña hormonal: por qué ocurre y cómo prevenirla</h2>
+        <h2><a href="/blog/migrana-hormonal.html">Migraña hormonal: por qué ocurre y cómo prevenirla</a></h2>
         <p>La caída brusca de estrógeno antes de la regla desestabiliza el sistema trigeminovascular. Qué es la migraña menstrual, sus señales de alarma y cómo prevenirla con alimentación.</p>
       </div>
       <div class="card-footer">
         <span class="card-date">10 octubre 2026</span>
-        <a href="/blog/migrana-hormonal.html" class="card-link">Leer artículo →</a>
+        <a href="/blog/migrana-hormonal.html" class="card-link" aria-hidden="true" tabindex="-1">Leer artículo →</a>
       </div>
     </article>
 
@@ -547,12 +556,12 @@ footer {
           <span class="card-tag" style="background:rgba(80,104,168,0.2);color:#8ea0d8;">Sueño</span>
           <span class="card-time">8 min de lectura</span>
         </div>
-        <h2>Sueño y ciclo menstrual: por qué duermes peor antes de la regla</h2>
+        <h2><a href="/blog/sueno-ciclo-menstrual.html">Sueño y ciclo menstrual: por qué duermes peor antes de la regla</a></h2>
         <p>Más calor por la noche, sueño más ligero y despertares antes de la regla. Te explicamos qué hacen la progesterona y el estrógeno con tu descanso y qué hábitos ayudan en cada fase.</p>
       </div>
       <div class="card-footer">
         <span class="card-date">4 diciembre 2026</span>
-        <a href="/blog/sueno-ciclo-menstrual.html" class="card-link">Leer artículo →</a>
+        <a href="/blog/sueno-ciclo-menstrual.html" class="card-link" aria-hidden="true" tabindex="-1">Leer artículo →</a>
       </div>
     </article>
 
