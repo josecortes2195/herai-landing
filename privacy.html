@@ -192,10 +192,10 @@
 </div>
 
 <div class="content">
-  <span class="updated">Última actualización: abril 2026</span>
+  <span class="updated">Última actualización: diciembre 2026</span>
 
   <div class="highlight-box">
-    <strong>Resumen:</strong> HerAI no vende tus datos, no los comparte con terceros con fines comerciales y tú siempre puedes solicitar su eliminación completa.
+    <strong>Resumen:</strong> HerAI no vende tus datos, no los comparte con terceros con fines comerciales y tú siempre puedes solicitar su eliminación completa. La app es gratuita y se financia con anuncios no personalizados: tus datos de salud nunca se usan para publicidad.
   </div>
 
   <h2>1. Quién es el responsable</h2>
@@ -210,6 +210,8 @@
     <li><strong>Registros de salud:</strong> síntomas, estado de ánimo, calidad del sueño, peso y niveles de energía que introduces manualmente.</li>
     <li><strong>Objetivos y preferencias:</strong> objetivo de salud, tipo de dieta, equipamiento de entrenamiento y alergias alimentarias.</li>
     <li><strong>Historial de chat:</strong> conversaciones con el asistente de IA para contextualizar las respuestas.</li>
+    <li><strong>Ubicación precisa (opcional):</strong> solo si das permiso, y solo mientras usas la sección Actividades, para mostrarte lugares cercanos. No la guardamos.</li>
+    <li><strong>Identificador de publicidad del dispositivo:</strong> lo recoge el SDK de anuncios de Google (AdMob) para mostrar los anuncios, medir su rendimiento y prevenir el fraude.</li>
   </ul>
   <p>HerAI <strong>no</strong> accede a datos de salud almacenados en Apple Health, Google Fit ni ninguna otra plataforma de salud del sistema operativo.</p>
 
@@ -219,10 +221,13 @@
     <li>Ofrecerte recomendaciones del asistente de IA adaptadas a tu momento del ciclo.</li>
     <li>Enviarte notificaciones sobre cambios de fase, recordatorios de registro y alertas de síntomas (solo si las activas).</li>
     <li>Mejorar el servicio mediante análisis estadísticos agregados y anónimos.</li>
+    <li>Mostrarte gimnasios, estudios, centros de belleza, farmacias y otros lugares cercanos (solo si das permiso de ubicación).</li>
+    <li>Mostrar anuncios con recompensa, que te permiten usar las funciones de la app de forma gratuita.</li>
   </ul>
 
   <h2>4. Base legal del tratamiento</h2>
   <p>El tratamiento de tus datos se basa en el <strong>consentimiento explícito</strong> que otorgas al crear tu cuenta y configurar tu perfil. Los datos de salud son categoría especial según el RGPD, y solo los tratamos con tu consentimiento expreso.</p>
+  <p>Para los anuncios, en la Unión Europea la app te pide tu consentimiento al abrirla mediante el formulario de Google. Puedes cambiar tu elección en cualquier momento desde Ajustes → Privacidad de anuncios.</p>
 
   <h2>5. Dónde se almacenan tus datos</h2>
   <p>Tus datos se almacenan de forma segura en <strong>Supabase</strong> (infraestructura en la UE), con cifrado en tránsito (TLS) y en reposo. La autenticación utiliza tokens seguros almacenados en el llavero cifrado de tu dispositivo.</p>
@@ -233,6 +238,8 @@
   <ul>
     <li><strong>Supabase:</strong> proveedor de infraestructura y base de datos (procesador de datos bajo acuerdo DPA).</li>
     <li><strong>Groq:</strong> proveedor de IA para generación de planes (solo datos de perfil necesarios, sin identificadores personales).</li>
+    <li><strong>Google (AdMob):</strong> red de anuncios. Recibe el identificador de publicidad del dispositivo y datos técnicos (modelo, sistema, dirección IP) para mostrar los anuncios. Nunca recibe tus datos de salud, de ciclo ni de perfil. Consulta <a href="https://policies.google.com/technologies/partner-sites?hl=es" target="_blank" rel="noopener">cómo usa Google estos datos</a>.</li>
+    <li><strong>OpenStreetMap:</strong> servicio público de mapas. Si das permiso de ubicación, recibe tus coordenadas para buscar los lugares cercanos y mostrar el mapa, sin ningún dato de tu cuenta.</li>
     <li><strong>Autoridades competentes:</strong> si fuera requerido por ley.</li>
   </ul>
 
@@ -251,13 +258,24 @@
   </ul>
   <p>Para ejercer cualquiera de estos derechos, escríbenos a <a href="mailto:heraiapp@gmail.com">heraiapp@gmail.com</a> o elimina tu cuenta directamente desde Ajustes en la app.</p>
 
-  <h2>9. Notificaciones push</h2>
+  <h2>9. Anuncios</h2>
+  <p>HerAI es gratuita. Algunas acciones, como generar un plan de nutrición o de entrenamiento, registrar el inicio o el fin de la regla o ampliar los mensajes diarios del chat, se desbloquean viendo un anuncio con recompensa de <strong>Google AdMob</strong>.</p>
+  <ul>
+    <li>Los anuncios son siempre <strong>no personalizados</strong>: no se eligen según tus intereses ni tu historial, y HerAI no comparte ningún dato de salud con la red de anuncios.</li>
+    <li>Google usa el identificador de publicidad del dispositivo para mostrar los anuncios, limitar cuántas veces ves el mismo, medir su rendimiento y detectar fraudes.</li>
+    <li>Puedes restablecer o eliminar el identificador de publicidad desde los ajustes de tu dispositivo (en Android: Ajustes → Google → Anuncios).</li>
+  </ul>
+
+  <h2>10. Ubicación</h2>
+  <p>La ubicación es opcional. Solo se pide cuando abres la sección Actividades y solo mientras la usas, nunca en segundo plano. Se envía a OpenStreetMap para buscar los lugares cercanos y no se guarda en ningún servidor. Si no das permiso, el resto de la app funciona con normalidad.</p>
+
+  <h2>11. Notificaciones push</h2>
   <p>Las notificaciones son completamente opcionales. Puedes activarlas o desactivarlas en cualquier momento desde Ajustes → Notificaciones dentro de la app, o desde los ajustes de tu dispositivo.</p>
 
-  <h2>10. Menores de edad</h2>
+  <h2>12. Menores de edad</h2>
   <p>HerAI no está dirigida a menores de 16 años. Si eres menor de 16 años, no debes usar la app. Si detectamos que hemos recopilado datos de un menor, los eliminaremos inmediatamente.</p>
 
-  <h2>11. Cambios en esta política</h2>
+  <h2>13. Cambios en esta política</h2>
   <p>Podemos actualizar esta política ocasionalmente. Te notificaremos en la app si los cambios son significativos. La fecha de la última actualización siempre estará visible en la parte superior de esta página.</p>
 
   <div class="contact-box">
