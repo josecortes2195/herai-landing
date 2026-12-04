@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://heraiapp.es/blog/</loc>
-    <lastmod>2026-08-18</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -57,6 +57,18 @@
   <url>
     <loc>https://heraiapp.es/blog/resistencia-insulina.html</loc>
     <lastmod>2026-08-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://heraiapp.es/blog/migrana-hormonal.html</loc>
+    <lastmod>2026-10-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://heraiapp.es/blog/sueno-ciclo-menstrual.html</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
