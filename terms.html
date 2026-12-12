@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Términos del Servicio — Herai</title>
+<meta name="description" content="Términos del servicio de Herai: condiciones de uso de la app, anuncios con recompensa, contenido generado por IA y responsabilidad.">
+<link rel="canonical" href="https://heraiapp.es/terms.html">
+<meta name="robots" content="noindex, follow">
+<link rel="icon" href="/img/favicon.svg?v=sello" type="image/svg+xml">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2QWDWBHNNY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2QWDWBHNNY');
+</script>
+<link rel="stylesheet" href="/brand.css">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --dark:   #1a0a14;
+    --burg:   #7b2252;
+    --rose:   #c96080;
+    --cream:  #f5ede8;
+    --muted:  rgba(245,237,232,0.5);
+    --text:   #2d1228;
+    --gray:   #6b4a5a;
+  }
+
+  body {
+    font-family: var(--ff-body);
+    background: #fdf8fa;
+    color: var(--text);
+    line-height: 1.7;
+  }
+
+  /* ── Nav ── */
+  nav {
+    background: var(--dark);
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .nav-back {
+    font-size: 13px;
+    color: var(--muted);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .nav-back:hover { color: #fff; }
+
+  /* ── Hero ── */
+  .hero {
+    background: linear-gradient(135deg, var(--dark) 0%, #3d1a30 100%);
+    padding: 80px 40px 60px;
+    text-align: center;
+  }
+  .hero h1 {
+    font-family: var(--ff-heading);
+    font-size: clamp(32px, 5vw, 52px);
+    color: #fff;
+    font-weight: 700; letter-spacing: -.045em;
+    margin-bottom: 16px;
+  }
+  .hero p {
+    font-size: 15px;
+    color: var(--muted);
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  /* ── Content ── */
+  .content {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 60px 24px 80px;
+  }
+
+  .updated {
+    display: inline-block;
+    background: #fce4ec;
+    color: var(--burg);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 100px;
+    margin-bottom: 40px;
+    letter-spacing: 0.3px;
+  }
+
+  h2 {
+    font-family: var(--ff-heading);
+    font-size: 22px;
+    font-weight: 650;
+    color: var(--burg);
+    margin: 40px 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(123,34,82,0.12);
+  }
+  h2:first-of-type { margin-top: 0; }
+
+  p { font-size: 15px; color: var(--text); margin-bottom: 14px; }
+
+  ul, ol {
+    margin: 0 0 14px 20px;
+    font-size: 15px;
+    color: var(--text);
+  }
+  li { margin-bottom: 6px; }
+
+  strong { color: var(--burg); font-weight: 600; }
+
+  a { color: var(--rose); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .highlight-box {
+    background: #fce4ec;
+    border-left: 3px solid var(--rose);
+    border-radius: 0 10px 10px 0;
+    padding: 16px 20px;
+    margin: 20px 0;
+    font-size: 14px;
+    color: var(--burg);
+  }
+
+  .contact-box {
+    background: var(--dark);
+    color: #fff;
+    border-radius: 16px;
+    padding: 32px;
+    margin-top: 48px;
+    text-align: center;
+  }
+  .contact-box h3 {
+    font-family: var(--ff-heading);
+    font-size: 22px;
+    font-weight: 650;
+    margin-bottom: 10px;
+  }
+  .contact-box p { color: var(--muted); font-size: 14px; margin-bottom: 16px; }
+  .contact-box a {
+    display: inline-block;
+    background: var(--rose);
+    color: #fff;
+    padding: 12px 28px;
+    border-radius: 100px;
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+  }
+
+  /* ── Footer ── */
+  footer {
+    background: var(--dark);
+    padding: 32px 40px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  footer a { color: var(--muted); }
+
+  @media (max-width: 600px) {
+    nav { padding: 16px 20px; }
+    .hero { padding: 60px 20px 40px; }
+    .content { padding: 40px 20px 60px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo" aria-label="Herai, inicio"><img class="nav-logo-on-dark" src="/img/herai-wordmark-on-dark.svg" alt="" width="104" height="42"></a>
+  <a href="/" class="nav-back">← Volver</a>
+</nav>
+
+<div class="hero">
+  <h1>Términos del Servicio</h1>
+  <p>Las condiciones para usar Herai, explicadas con claridad.</p>
+</div>
+
+<div class="content">
+  <span class="updated">Última actualización: diciembre 2026</span>
+
+  <div class="highlight-box">
+    <strong>Resumen:</strong> Herai es una app gratuita que te ayuda a adaptar tu alimentación y tu entrenamiento a tu ciclo menstrual. Es informativa: no es un producto sanitario, no diagnostica ni sustituye a tu médica o médico y no sirve como método anticonceptivo. Se financia con anuncios con recompensa no personalizados.
+  </div>
+
+  <h2>1. Quién presta el servicio</h2>
+  <p>La aplicación Herai (en adelante, «Herai» o «la app») la ofrece <strong>Herai</strong>, con contacto en <a href="mailto:heraiapp@gmail.com">heraiapp@gmail.com</a>. Estos términos regulan el uso de la app para Android y de este sitio web.</p>
+  <p>Al crear una cuenta o usar la app aceptas estos términos. Si no estás de acuerdo con ellos, no uses Herai.</p>
+
+  <h2>2. Qué es Herai</h2>
+  <p>Herai te permite registrar tu ciclo menstrual, tus síntomas, tu sueño, tu ánimo y otros hábitos, y te ofrece:</p>
+  <ul>
+    <li>Información sobre tu fase hormonal y cómo puede influir en tu energía y tu bienestar.</li>
+    <li>Planes de nutrición y de entrenamiento adaptados a tu ciclo, generados con inteligencia artificial.</li>
+    <li>Un asistente de chat con IA para resolver dudas generales.</li>
+    <li>Una biblioteca de artículos y la búsqueda de lugares cercanos (gimnasios, estudios, farmacias…).</li>
+  </ul>
+
+  <h2>3. Herai no es consejo médico</h2>
+  <p>Todo el contenido de Herai, incluido el que genera la IA, es <strong>informativo y de bienestar general</strong>:</p>
+  <ul>
+    <li>Herai <strong>no es un producto sanitario</strong> y no está pensada para diagnosticar, tratar, curar ni prevenir ninguna enfermedad.</li>
+    <li>Las predicciones del ciclo, de la fase y de la ovulación son <strong>estimaciones</strong> y pueden no ser exactas. <strong>No uses Herai como método anticonceptivo</strong> ni para buscar o evitar un embarazo.</li>
+    <li>Antes de cambiar tu alimentación, empezar un entrenamiento o tomar suplementos, consulta con un profesional sanitario, sobre todo si estás embarazada, en periodo de lactancia o tienes alguna enfermedad, alergia, trastorno de la conducta alimentaria o lesión.</li>
+    <li>Si tienes síntomas preocupantes o una urgencia, acude a un profesional sanitario o llama al <strong>112</strong>.</li>
+  </ul>
+
+  <h2>4. Contenido generado por inteligencia artificial</h2>
+  <p>Los planes, las recetas, las listas de la compra y las respuestas del chat se generan automáticamente con un modelo de IA a partir de los datos de tu perfil. La IA puede equivocarse, dar información incompleta o no tener en cuenta tu situación concreta. Revisa siempre lo que te propone, especialmente en relación con alergias, intolerancias y alimentos que evitas, y no lo sigas si no te parece adecuado para ti.</p>
+
+  <h2>5. Tu cuenta</h2>
+  <ul>
+    <li>Para usar Herai necesitas una cuenta con tu email y una contraseña. Debes tener <strong>al menos 16 años</strong>.</li>
+    <li>Eres responsable de mantener la confidencialidad de tu contraseña y de lo que se haga desde tu cuenta. Avísanos si crees que alguien la está usando sin tu permiso.</li>
+    <li>Procura que los datos que introduces sean correctos: las recomendaciones dependen de ellos.</li>
+    <li>Puedes eliminar tu cuenta y todos tus datos cuando quieras desde Ajustes en la app o siguiendo los pasos de <a href="/delete-account.html">esta página</a>.</li>
+  </ul>
+
+  <h2>6. Uso aceptable</h2>
+  <p>Al usar Herai te comprometes a no:</p>
+  <ul>
+    <li>Usar la app para fines ilegales o contrarios a estos términos.</li>
+    <li>Intentar acceder sin autorización a la app, a sus servidores o a las cuentas de otras personas.</li>
+    <li>Saltarte de forma automatizada los límites de uso, como el número de mensajes del chat o los anuncios con recompensa.</li>
+    <li>Copiar, descompilar o revender la app o su contenido, salvo en lo que permita la ley.</li>
+    <li>Usar el chat para generar contenido ofensivo, dañino o que infrinja derechos de terceros.</li>
+  </ul>
+  <p>Si incumples estos términos podremos suspender o cerrar tu cuenta, avisándote cuando sea posible.</p>
+
+  <h2>7. Precio y anuncios</h2>
+  <p>Herai es <strong>gratuita</strong> y no tiene compras dentro de la app ni suscripciones. Se financia con anuncios con recompensa de Google AdMob:</p>
+  <ul>
+    <li>Algunas acciones, como generar o regenerar un plan de nutrición o de entrenamiento, registrar el inicio o el fin de la regla o ampliar los mensajes del chat, se desbloquean viendo un anuncio.</li>
+    <li>El chat incluye 5 mensajes al día; cada anuncio completado añade otros 5. Estos límites pueden cambiar.</li>
+    <li>Los anuncios son siempre <strong>no personalizados</strong> y la red de anuncios nunca recibe tus datos de salud. Más detalles en la <a href="/privacy.html">Política de Privacidad</a>.</li>
+    <li>No respondemos del contenido de los anuncios ni de los productos o servicios de terceros que se anuncian.</li>
+  </ul>
+
+  <h2>8. Privacidad</h2>
+  <p>El tratamiento de tus datos personales, incluidos los de salud, se rige por nuestra <a href="/privacy.html">Política de Privacidad</a>, que forma parte de estos términos.</p>
+
+  <h2>9. Propiedad intelectual</h2>
+  <p>La app, su diseño, su marca, sus textos, sus ilustraciones y los artículos de la biblioteca pertenecen a Herai o a sus licenciantes. Te damos un permiso personal, gratuito, no exclusivo e intransferible para usar la app en tus dispositivos con fines personales y no comerciales. Los datos que registras son tuyos.</p>
+
+  <h2>10. Disponibilidad y cambios en el servicio</h2>
+  <p>Trabajamos para que Herai funcione bien, pero no podemos garantizar que esté siempre disponible o libre de errores. Podemos actualizar, cambiar o dejar de ofrecer funciones, y algunas dependen de servicios de terceros (como la IA, los mapas o los anuncios). Si decidimos cerrar el servicio, te avisaremos con antelación razonable para que puedas exportar tus datos.</p>
+
+  <h2>11. Responsabilidad</h2>
+  <p>Herai se ofrece gratis y tal como está. En la medida en que lo permita la ley, Herai no responde de los daños derivados de decisiones de salud, alimentación o ejercicio tomadas a partir del contenido de la app, ni de la interrupción del servicio o de la pérdida de datos causada por terceros. Nada de lo anterior limita la responsabilidad que no se pueda excluir por ley, como la derivada de dolo o negligencia grave, ni los derechos que te reconoce la normativa de protección de los consumidores.</p>
+
+  <h2>12. Cambios en estos términos</h2>
+  <p>Podemos actualizar estos términos ocasionalmente. Si los cambios son importantes, te avisaremos en la app antes de que se apliquen. La fecha de la última actualización siempre estará visible en la parte superior de esta página. Si sigues usando Herai después de los cambios, entenderemos que los aceptas; si no estás de acuerdo, puedes eliminar tu cuenta.</p>
+
+  <h2>13. Ley aplicable y reclamaciones</h2>
+  <p>Estos términos se rigen por la legislación española. Si tienes una queja, escríbenos primero a <a href="mailto:heraiapp@gmail.com">heraiapp@gmail.com</a> e intentaremos resolverla. Como consumidora, conservas los derechos que te reconozca la ley de tu país de residencia y puedes acudir a los tribunales de tu domicilio.</p>
+
+  <div class="contact-box">
+    <h3>¿Tienes alguna pregunta?</h3>
+    <p>Escríbenos si tienes cualquier duda sobre estos términos o sobre el uso de Herai.</p>
+    <a href="mailto:heraiapp@gmail.com">Contactar</a>
+  </div>
+</div>
+
+<footer>
+  © 2026 Herai · <a href="/">heraiapp.es</a> · <a href="/privacy.html">Privacidad</a>
+</footer>
+
+</body>
+</html>
