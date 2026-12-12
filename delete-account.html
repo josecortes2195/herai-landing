@@ -15,9 +15,7 @@
   gtag('js', new Date());
   gtag('config', 'G-2QWDWBHNNY');
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@0,300;0,400;0,500;0,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/brand.css">
 <style>
   *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -32,7 +30,7 @@
   }
 
   body {
-    font-family: 'DM Sans', sans-serif;
+    font-family: var(--ff-body);
     background: #fdf8fa;
     color: var(--text);
     line-height: 1.7;
@@ -44,13 +42,6 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-  }
-  .nav-logo {
-    font-family: 'Playfair Display', serif;
-    font-size: 22px;
-    color: #fff;
-    text-decoration: none;
-    font-style: italic;
   }
   .nav-back {
     font-size: 13px;
@@ -66,10 +57,10 @@
     text-align: center;
   }
   .hero h1 {
-    font-family: 'Playfair Display', serif;
+    font-family: var(--ff-heading);
     font-size: clamp(28px, 4vw, 46px);
     color: #fff;
-    font-weight: 400;
+    font-weight: 700; letter-spacing: -.045em;
     margin-bottom: 16px;
   }
   .hero p {
@@ -98,9 +89,9 @@
   }
 
   h2 {
-    font-family: 'Playfair Display', serif;
+    font-family: var(--ff-heading);
     font-size: 22px;
-    font-weight: 600;
+    font-weight: 650;
     color: var(--burg);
     margin: 40px 0 12px;
     padding-bottom: 8px;
@@ -188,7 +179,7 @@
 <body>
 
 <nav>
-  <a href="/" class="nav-logo">HerAI</a>
+  <a href="/" class="nav-logo" aria-label="HerAI, inicio"><img class="nav-logo-on-dark" src="/img/herai-wordmark-on-dark.svg" alt="" width="104" height="42"></a>
   <a href="/" class="nav-back">← Volver al inicio</a>
 </nav>
 
