@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>HerAI: app de ciclo menstrual y salud hormonal con IA</title>
-<meta name="description" content="App gratuita para Android que adapta tu nutrición y tu entrenamiento a cada fase de tu ciclo menstrual: plan de comidas, rutina de entreno, seguimiento del ciclo y chat con IA.">
+<meta name="description" content="App gratuita para iPhone y Android que adapta tu nutrición y tu entrenamiento a cada fase de tu ciclo menstrual: plan de comidas, rutina de entreno, seguimiento del ciclo y chat con IA.">
 <link rel="canonical" href="https://heraiapp.es/">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <meta name="robots" content="index, follow">
@@ -30,7 +30,7 @@
 <meta property="og:site_name" content="HerAI">
 <meta property="og:locale" content="es_ES">
 <meta property="og:title" content="HerAI: app de ciclo menstrual y salud hormonal con IA">
-<meta property="og:description" content="App gratuita para Android que adapta tu nutrición y tu entrenamiento a cada fase de tu ciclo menstrual: plan de comidas, rutina de entreno, seguimiento del ciclo y chat con IA.">
+<meta property="og:description" content="App gratuita para iPhone y Android que adapta tu nutrición y tu entrenamiento a cada fase de tu ciclo menstrual: plan de comidas, rutina de entreno, seguimiento del ciclo y chat con IA.">
 <meta property="og:image" content="https://heraiapp.es/img/og-image.png?v=sello">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -39,7 +39,7 @@
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="HerAI: app de ciclo menstrual y salud hormonal con IA">
-<meta name="twitter:description" content="La app que adapta tu nutrición y tu entrenamiento a cada fase de tu ciclo menstrual.">
+<meta name="twitter:description" content="HerAI para iPhone y Android adapta tu nutrición y entrenamiento a cada fase de tu ciclo menstrual.">
 <meta name="twitter:image" content="https://heraiapp.es/img/twitter-card.png?v=sello">
 <meta name="twitter:image:alt" content="HerAI, salud hormonal personalizada">
 
@@ -72,6 +72,7 @@
       },
       "email": "heraiapp@gmail.com",
       "sameAs": [
+        "https://apps.apple.com/es/app/herai-ciclo-y-nutrici%C3%B3n/id6846828607",
         "https://play.google.com/store/apps/details?id=com.heraiapp.android"
       ]
     },
@@ -81,10 +82,10 @@
       "name": "HerAI",
       "description": "App de salud hormonal femenina que adapta tu nutrición y tu entrenamiento a cada fase de tu ciclo menstrual, con seguimiento del ciclo, registro de sueño y síntomas y chat con IA.",
       "url": "https://heraiapp.es/",
-      "installUrl": "https://play.google.com/store/apps/details?id=com.heraiapp.android",
-      "downloadUrl": "https://play.google.com/store/apps/details?id=com.heraiapp.android",
+      "installUrl": ["https://apps.apple.com/es/app/herai-ciclo-y-nutrici%C3%B3n/id6846828607", "https://play.google.com/store/apps/details?id=com.heraiapp.android"],
+      "downloadUrl": ["https://apps.apple.com/es/app/herai-ciclo-y-nutrici%C3%B3n/id6846828607", "https://play.google.com/store/apps/details?id=com.heraiapp.android"],
       "applicationCategory": "HealthApplication",
-      "operatingSystem": "Android",
+      "operatingSystem": ["iOS", "Android"],
       "inLanguage": "es",
       "isAccessibleForFree": true,
       "publisher": {
@@ -126,7 +127,7 @@
       "name": "¿Qué es HerAI?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "HerAI es una app de salud hormonal femenina para Android. Calcula en qué fase de tu ciclo menstrual estás y adapta cada día tu nutrición, tu entrenamiento y tus recomendaciones de bienestar a esa fase, con ayuda de inteligencia artificial."
+        "text": "HerAI es una app de salud hormonal femenina para iPhone y Android. Calcula en qué fase de tu ciclo menstrual estás y adapta cada día tu nutrición, tu entrenamiento y tus recomendaciones de bienestar a esa fase, con ayuda de inteligencia artificial."
       }
     },
     {
@@ -182,7 +183,7 @@
       "name": "¿En qué móviles está disponible HerAI?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "HerAI está disponible para Android en Google Play. Todavía no hay versión para iPhone."
+        "text": "HerAI está disponible para iPhone en App Store y para Android en Google Play."
       }
     },
     {
@@ -1064,7 +1065,14 @@ footer {
   .hero-badges { flex-wrap: wrap; justify-content: center; gap: 12px; }
   .hero-badges-divider { display: none; }
   .hero-badge-num { font-size: 1.5rem; }
-  .hero-actions { flex-direction: column; align-items: center; }
+  .hero-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 360px;
+    margin-inline: auto;
+  }
+  .hero-actions .btn-primary { padding-inline: 12px; }
+  .hero-actions .btn-ghost { grid-column: 1 / -1; justify-self: center; }
   .btn-primary, .btn-ghost { width: 100%; max-width: 320px; justify-content: center; }
 
   /* conditions */
@@ -1342,7 +1350,7 @@ h3.guide-title {
     <li><a href="#science">Ciencia</a></li>
     <li><a href="/blog/">Blog</a></li>
   </ul>
-  <a href="https://play.google.com/store/apps/details?id=com.heraiapp.android" class="nav-cta" target="_blank" rel="noopener">Descargar</a>
+  <a href="#download" class="nav-cta">Descargar</a>
   <button class="nav-hamburger" id="hamburger" aria-label="Abrir menú" aria-controls="mobileMenu" aria-expanded="false">
     <span></span><span></span><span></span>
   </button>
@@ -1357,7 +1365,7 @@ h3.guide-title {
   <a href="#conditions" class="menu-link">Condiciones</a>
   <a href="#science" class="menu-link">Ciencia</a>
   <a href="/blog/" class="menu-link">Blog</a>
-  <a href="https://play.google.com/store/apps/details?id=com.heraiapp.android" class="menu-link" target="_blank" rel="noopener" style="color: var(--rose-l)">Descargar app</a>
+  <a href="#download" class="menu-link" style="color: var(--rose-l)">Descargar app</a>
 </div>
 
 <main>
@@ -1383,10 +1391,8 @@ h3.guide-title {
   </p>
 
   <div class="hero-actions">
-    <a href="https://play.google.com/store/apps/details?id=com.heraiapp.android" class="btn-primary" target="_blank" rel="noopener">
-      Descargar gratis
-      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </a>
+    <a href="https://apps.apple.com/es/app/herai-ciclo-y-nutrici%C3%B3n/id6846828607" class="btn-primary" target="_blank" rel="noopener" aria-label="Descargar HerAI para iPhone en App Store">App Store</a>
+    <a href="https://play.google.com/store/apps/details?id=com.heraiapp.android" class="btn-primary" target="_blank" rel="noopener" aria-label="Descargar HerAI para Android en Google Play">Google Play</a>
     <a href="#showcase-hoy" class="btn-ghost">Ver cómo funciona</a>
   </div>
 
@@ -1820,8 +1826,8 @@ h3.guide-title {
       </div>
       <div class="science-pillar">
         <div class="science-pillar-icon"><svg><use href="#ic-phone"/></svg></div>
-        <span class="science-pillar-name">Android</span>
-        <span class="science-pillar-desc">Gratis en Google Play, con modo oscuro</span>
+        <span class="science-pillar-name">iPhone y Android</span>
+        <span class="science-pillar-desc">En App Store y Google Play, con modo oscuro</span>
       </div>
     </div>
   </div>
@@ -1881,7 +1887,7 @@ h3.guide-title {
     <div class="faq-list">
       <details class="faq-item">
         <summary>¿Qué es HerAI?</summary>
-        <p>HerAI es una app de salud hormonal femenina para Android. Calcula en qué fase de tu ciclo menstrual estás y adapta cada día tu nutrición, tu entrenamiento y tus recomendaciones de bienestar a esa fase, con ayuda de inteligencia artificial.</p>
+        <p>HerAI es una app de salud hormonal femenina para iPhone y Android. Calcula en qué fase de tu ciclo menstrual estás y adapta cada día tu nutrición, tu entrenamiento y tus recomendaciones de bienestar a esa fase, con ayuda de inteligencia artificial.</p>
       </details>
       <details class="faq-item">
         <summary>¿Para qué sirve una app de salud hormonal?</summary>
@@ -1909,7 +1915,7 @@ h3.guide-title {
       </details>
       <details class="faq-item">
         <summary>¿En qué móviles está disponible HerAI?</summary>
-        <p>HerAI está disponible para Android en Google Play. Todavía no hay versión para iPhone.</p>
+        <p>HerAI está disponible para iPhone en App Store y para Android en Google Play.</p>
       </details>
       <details class="faq-item">
         <summary>¿HerAI sustituye a mi médico o sirve como anticonceptivo?</summary>
@@ -1924,10 +1930,17 @@ h3.guide-title {
   <div class="section-inner" style="text-align:center">
     <div class="section-label" style="justify-content:center">Empieza hoy</div>
     <h2 class="section-title">Descarga <em>HerAI</em> gratis</h2>
-    <p class="section-desc" style="margin:0 auto">Disponible ahora en Google Play. Tu plan personalizado te espera.</p>
+    <p class="section-desc" style="margin:0 auto">Disponible para iPhone y Android. Descárgala en App Store o Google Play.</p>
     <div class="store-badges">
-      <a href="https://play.google.com/store/apps/details?id=com.heraiapp.android" class="store-badge" target="_blank" rel="noopener">
-        <svg class="store-badge-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10 3V13M10 13L6 9M10 13L14 9M4 16H16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <a href="https://apps.apple.com/es/app/herai-ciclo-y-nutrici%C3%B3n/id6846828607" class="store-badge" target="_blank" rel="noopener" aria-label="Descargar HerAI para iPhone en App Store">
+        <svg class="store-badge-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10 3V13M10 13L6 9M10 13L14 9M4 16H16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>
+          <span class="store-badge-sub">Disponible en</span>
+          App Store
+        </span>
+      </a>
+      <a href="https://play.google.com/store/apps/details?id=com.heraiapp.android" class="store-badge" target="_blank" rel="noopener" aria-label="Descargar HerAI para Android en Google Play">
+        <svg class="store-badge-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10 3V13M10 13L6 9M10 13L14 9M4 16H16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <span>
           <span class="store-badge-sub">Disponible en</span>
           Google Play

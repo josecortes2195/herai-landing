@@ -41,3 +41,10 @@ nav.on-light .nav-logo-on-light { display: block; }
   opacity: 0.55;
   display: block;
 }
+
+.article-store-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
